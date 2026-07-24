@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Main Container -->
+
+    <div class="player-container">
+
+        <!-- Left Side -->
+
+        <div class="left">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-music"></i>
+
+                <h2>EchoTune</h2>
+
+            </div>
+
+            <!-- Album Cover -->
+
+            <div class="cover-box">
+
+                <img id="cover"
+                    src="images/cover1.jpg"
+                    alt="Album Cover">
+
+            </div>
+
+            <!-- Song Details -->
+
+            <div class="song-details">
+
+                <h2 id="title">Song Title</h2>
+
+                <h4 id="artist">Artist Name</h4>
+
+            </div>
+
+            <!-- Progress -->
+
+            <div class="progress-area">
+
+                <span id="currentTime">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    value="0"
+                    min="0"
+                    max="100">
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+            <!-- Controls -->
+
+            <div class="controls">
+
+                <button id="shuffle">
+
+                    <i class="fa-solid fa-shuffle"></i>
+
+                </button>
+
+                <button id="previous">
+
+                    <i class="fa-solid fa-backward"></i>
+
+                </button>
+
+                <button id="play">
+
+                    <i class="fa-solid fa-play"></i>
+
+                </button>
+
+                <button id="next">
+
+                    <i class="fa-solid fa-forward"></i>
+
+                </button>
+
+                <button id="repeat">
+
+                    <i class="fa-solid fa-repeat"></i>
+
+                </button>
+
+            </div>
+
+            <!-- Volume -->
+
+            <div class="volume">
+
+                <button id="mute">
+
+                    <i class="fa-solid fa-volume-high"></i>
+
+                </button>
+
+                <input
+                    type="range"
+                    id="volume"
+                    value="100"
+                    min="0"
+                    max="100">
+
+            </div>
+
+        </div>
+                <!-- Right Side -->
+
+        <div class="right">
+
+            <h2>
+
+                <i class="fa-solid fa-list"></i>
+
+                Playlist
+
+            </h2>
+
+            <ul id="playlist">
+
+    <li class="song active" data-index="0">
+
+        <img src="images/cover1.jpg" alt="Inthandham">
+
+        <div>
+
+            <h4>Inthandham</h4>
+
+            <p>S. P. Charan</p>
+
+        </div>
+
+    </li>
+
+    <li class="song" data-index="1">
+
+        <img src="images/cover2.jpg" alt="Samajavaragamana">
+
+        <div>
+
+            <h4>Samajavaragamana</h4>
+
+            <p>Sid Sriram</p>
+
+        </div>
+
+    </li>
+
+    <li class="song" data-index="2">
+
+        <img src="images/cover3.jpg" alt="Butta Bomma">
+
+        <div>
+
+            <h4>Butta Bomma</h4>
+
+            <p>Armaan Malik</p>
+
+        </div>
+
+    </li>
+
+    <li class="song" data-index="3">
+
+        <img src="images/cover4.jpg" alt="Srivalli">
+
+        <div>
+
+            <h4>Srivalli</h4>
+
+            <p>Sid Sriram</p>
+
+        </div>
+
+    </li>
+
+    <li class="song" data-index="4">
+
+        <img src="images/cover5.jpg" alt="Nee Kannu Neeli Samudram">
+
+        <div>
+
+            <h4>Nee Kannu Neeli Samudram</h4>
+
+            <p>Javed Ali</p>
+
+        </div>
+
+    </li>
+
+</ul>
+
+        </div>
+
+    </div>
+
+    <!-- Audio Player -->
+
+    <audio id="audio">
+
+        <source src="music/song1.mp3" type="audio/mpeg">
+
+    </audio>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
